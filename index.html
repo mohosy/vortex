@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vortex | Orbit Sandbox</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Vortex</h1>
+      <p>Real-time gravity sandbox with emergent orbital behavior.</p>
+    </header>
+
+    <section class="panel controls">
+      <label>
+        Bodies
+        <input id="count" type="range" min="20" max="240" value="90" />
+        <span id="countValue"></span>
+      </label>
+
+      <label>
+        Gravity
+        <input id="gravity" type="range" min="10" max="300" value="95" />
+        <span id="gravityValue"></span>
+      </label>
+
+      <label>
+        Damping
+        <input id="damping" type="range" min="900" max="999" value="986" />
+        <span id="dampingValue"></span>
+      </label>
+
+      <div class="actions">
+        <button id="reseed">Reseed</button>
+        <button id="burst">Burst</button>
+        <button id="toggleTrail">Trail: On</button>
+      </div>
+    </section>
+
+    <section class="panel stats" id="stats"></section>
+
+    <section class="panel canvas-wrap">
+      <canvas id="sim" width="1100" height="620"></canvas>
+      <p class="hint">Move cursor to attract. Hold mouse button to repel and scatter clusters.</p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
